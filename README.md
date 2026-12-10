@@ -18,7 +18,7 @@ Made it as a fun project and because it's cool
 
 # Bill Of Materials
 | **Items** | **Price** | **Link** |
-| :---: | :---: | :---: |
+| :--- | :--- | :--- |
 | `ESP32-C3-DevKitM-1` | $12.49 | [Link](https://www.amazon.com/HiLetgo-ESP32-C3-DevKitM-1-Development-ESP32-C3-MINI-1-ESP32-C3FN4/dp/B0CDWY6GDJ/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.FfATwIBKxz_3psSIc7QSib7L9qE2CF4iQUSlysStEuVLBo8o-e9z_T-uXH3WDiH0ACpJpL3Z_HaCo_Svr1po_qmE9ZzyhQlhG3HpVDihcQcmejbKuHjhZeMgHE9vrwVjfzGiHpWDZdCoGW-dekZNYSUzy4LtFdrYP_uNmUpjv-Rdrgn9JFh2bAF3IOzybDqPPUY7WjsmrcM3sPIBUZLwozeV3WR9oO-C_pC1DeBb02k.fQ0mh2PfHouAUUrKru9soL9ZiOpoNSEpL-IlDGf8yiY&dib_tag=se&keywords=esp32-c3-devkitm-1&qid=1796860481&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
 | `Adafruit 1.28" 240x240 Round TFT LCD Display` | $17.50 | [Link](https://www.adafruit.com/product/6178?srsltid=AY6E962vHl2OQckxCzjtEAghUee9hb81iq-3czt1GpHF87afCcaZLPVY) |
 | `3.7V 502030 250mAh Lipo Battery` | $8.99 | [Link](https://www.amazon.com/EEMB-Battery-Rechargeable-Lithium-Connector/dp/B08FD3V6TF?ref_=ast_sto_dp&th=1) |
