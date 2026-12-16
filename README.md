@@ -4,6 +4,9 @@ DigiPin is a super cool digital backpack pin!!
 # Why i made this
 Made it as a fun project and because it's cool
 
+# CAD Link
+[Onshape](https://cad.onshape.com/documents/e15d22ee8064823979cd7b85/w/b2ad38d15be87453c05bb956/e/ac93bb9f05926aa6e1faa1c4?renderMode=0&uiState=6b2267a335932be7373960fd)
+
 # Screenshots
 ## Schematic
 <img width="631" height="494" alt="image" src="https://github.com/user-attachments/assets/e151f94a-7964-4ee1-bc11-099ada325f7d" />
